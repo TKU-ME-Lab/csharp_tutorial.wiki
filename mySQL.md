@@ -1,9 +1,22 @@
-先記錄兩種方法  
+連結方法    
 
     MySqlConnection conn = new MySqlConnection("server=" + "127.0.0.1" + ";port=" + textBox_MySQL_port.Text + ";uid=root;password=;database=testbeacon");
-    MySqlCommand command = conn.CreateCommand();
     conn.Open();
-    command.CommandText = "INSERT INTO `data` (`time`, `iBeacon`, `position`, `RSS`) VALUES (CURRENT_TIMESTAMP, '" + beacon.ToString() + "', '" + position.ToString() + "', '" + rnd.ToString() + "');";//寫資料
-    command.ExecuteNonQuery();//Executes a Transact-SQL statement against the connection and returns the number of rows affected.
 
-這是用來寫資料的
+可以在建造MySqlCommand的時候用  
+
+    MySqlCommand command = conn.CreateCommand();
+    command.CommandText = "mySQL字串"
+
+或可以先把Text丟進去  
+
+    MySqlCommand command = new MySqlCommand("mySQL字串", conn);
+
+再來是執行  
+直接執行然後回傳影響的row數  
+
+    command.ExecuteNonQuery();
+
+或是要開啟reader  
+
+    MySqlDataReader reader = command .ExecuteReader();
