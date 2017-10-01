@@ -1,3 +1,8 @@
+# 安裝
+C#參考的
+[Download MySQL Installer](https://dev.mysql.com/downloads/installer/)
+`using MySql.Data.MySqlClient;`
+
 連結方法    
 
     MySqlConnection conn = new MySqlConnection("連結字串");
