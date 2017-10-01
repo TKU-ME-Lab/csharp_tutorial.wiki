@@ -29,4 +29,6 @@ C# 要參考的東西
 
 
 ## mySQL語法
-`"INSERT INTO `data` (`time`, `iBeacon`, `position`, `RSS`) VALUES (CURRENT_TIMESTAMP, '" + beacon.ToString() + "', '" + position.ToString() + "', '" + rnd.ToString() + "');"`
+
+    "INSERT INTO `data` (`time`, `iBeacon`, `position`, `RSS`) VALUES (CURRENT_TIMESTAMP, '" + beacon.ToString() + "', '" + position.ToString() + "', '" + rnd.ToString() + "');"
+
