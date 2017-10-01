@@ -1,9 +1,10 @@
 # 安裝
-C#參考的
-[Download MySQL Installer](https://dev.mysql.com/downloads/installer/)
-`using MySql.Data.MySqlClient;`
+C# 要參考的東西  
+[Download MySQL Installer](https://dev.mysql.com/downloads/installer/)  
 
-連結方法    
+
+# 使用    
+`using MySql.Data.MySqlClient;` 
 
     MySqlConnection conn = new MySqlConnection("連結字串");
     conn.Open();
@@ -25,3 +26,7 @@ C#參考的
 或是要開啟reader  
 
     MySqlDataReader reader = command .ExecuteReader();
+
+
+## mySQL語法
+`"INSERT INTO `data` (`time`, `iBeacon`, `position`, `RSS`) VALUES (CURRENT_TIMESTAMP, '" + beacon.ToString() + "', '" + position.ToString() + "', '" + rnd.ToString() + "');"`
