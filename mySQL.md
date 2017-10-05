@@ -3,12 +3,14 @@ C# 要參考的東西
 [Download MySQL Installer](https://dev.mysql.com/downloads/installer/)  
 
 
-# 使用    
+# 使用   
+### Connection   
 `using MySql.Data.MySqlClient;` 
 
     MySqlConnection conn = new MySqlConnection("連結字串");
     conn.Open();
-
+  
+### command     
 可以在建造MySqlCommand的時候用  
 
     MySqlCommand command = conn.CreateCommand();
@@ -18,6 +20,7 @@ C# 要參考的東西
 
     MySqlCommand command = new MySqlCommand("mySQL字串", conn);
 
+### Execut or Reader     
 再來是執行  
 直接執行然後回傳影響的row數  
 
