@@ -24,9 +24,9 @@ Emgu CV is a cross platform .Net wrapper to the OpenCV image processing library.
 
 * code  
 
-    ICapture webCam = null;
-    webCam = new VideoCapture(0);
-    imageBox1.Image = webCam.QueryFrame();
+     ICapture webCam = null;  
+     webCam = new VideoCapture(0);  
+     imageBox1.Image = webCam.QueryFrame();  
 
 * notes  
 EmguCV 3.x 主要是使用`Mat`的格式  
