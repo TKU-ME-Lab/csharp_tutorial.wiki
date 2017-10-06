@@ -7,13 +7,16 @@ Emgu CV is a cross platform .Net wrapper to the OpenCV image processing library.
 [download link](https://sourceforge.net/projects/emgucv/files/)  
   
 # 安裝  
-* 電腦設定
+### 電腦設定
 使用跟OpenCV有點像 要設[環境參數]  
 `C:\Emgu\emgucv-windesktop 3.2.0.2682\bin`  
 `C:\Emgu\emgucv-windesktop 3.2.0.2682\bin\x64`  
-* 參考設定
+### 參考設定
 方案總管 右鍵 加入參考  
 把bin中的 .dll 都加進去  
+### 匯入工具箱  
+在工具箱中按右鍵->選擇項目->瀏覽->`Emgu.CV.UI`  
+像ImageBox的這種工具就可以用拉~  
   
 # 使用  
 EmguCV與OpenCV基本上是一樣的  
