@@ -16,6 +16,16 @@ Emgu CV is a cross platform .Net wrapper to the OpenCV image processing library.
 把bin中的 .dll 都加進去  
   
 # 使用  
+EmguCV與OpenCV基本上是一樣的  
+在使用EmguCV函式時使用`CvInvoke`這個class就可以用起來跟OpenCV幾乎一樣  
+在這裡列出一些會不太一樣的地方，讓會OpenCV的人更快進入狀況  
+* 有些struct名稱會有些不太一樣  
+`[.NET]MCvScalar = [C++]Scalar`  
+* 傳指標(`&src`)會變成`IInputArray` `IOutputArray`  
+`[.NET]Erode(IInputArray src, IOutputArray dst, IInputArray element, .....`  
+`[C++]erode(const Mat &src, Mat &dst, .....`  
+
+
 ## webcam範例  
 ### include  
 `using Emgu.CV`  
