@@ -5,6 +5,6 @@
   * links  
     * links  
   
-* mySQL  
+* [mySQL](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/mySQL)  
   
-* C# tips  
+* [C# tips](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/C%23-tips)  
