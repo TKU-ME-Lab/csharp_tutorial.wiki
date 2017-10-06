@@ -2,8 +2,9 @@
 效仿阿洲那類的  
 
 * [Emgu CV](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/EmguCV-3.x)  
+  * basic
+  * [webcam capture](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/EmguCV-3.x#code)  
   * links  
-    * links  
   
 * [mySQL](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/mySQL)  
   
