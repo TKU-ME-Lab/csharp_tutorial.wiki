@@ -12,8 +12,8 @@ ImageBox是用來顯示圖片用的
 `ImageBox1.image = new Mat();`  
 ### Properties  
 * SizeMode 
-  * Normal:影像尺寸不變，框框從左上開始。  
-  * StretchImage:  
-  * AutoSize:影像按比例縮放fit進框框。  
-  * CenterImage  
-  * Zoom:影像縮放到整個fit框框。  
+  * Normal:影像尺寸不變，框框從左上開始。(所以可能只顯示左上的影像)  
+  * StretchImage:影像縮放到整個fit框框。  
+  * AutoSize:框框變成影像大小。  
+  * CenterImage:  
+  * Zoom:影像會維持比例縮放去fit框框。  
