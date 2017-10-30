@@ -1,0 +1,1 @@
+攝影機使用方法前面提過([link](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/EmguCV-3.x#webcam%E7%AF%84%E4%BE%8B))
