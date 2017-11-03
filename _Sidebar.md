@@ -6,6 +6,7 @@
 * [Emgu CV](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/EmguCV-3.x)  
   * [basic](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/Basic)
   * [webcam capture](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/EmguCV-3.x#code)  
+  * threads
   * links  
   
 * [mySQL](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/mySQL)  
