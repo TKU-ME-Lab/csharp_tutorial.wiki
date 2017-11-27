@@ -40,9 +40,9 @@
 
 # 安裝WebDriver
 [WebDriver](https://docs.microsoft.com/en-us/microsoft-edge/dev-guide/tools/webdriver)
-下載
-然後網站上有C#範例
+下載 然後網站上有C#範例  
 
-[安裝指南](https://automatetheplanet.com/microsoft-edge-webdriver-what-everybody-ought-know-about/)
-所以在NuGet要加入 Selenium.WebDriver
-後面我用fireFox因為edge目前失敗
+[安裝指南](https://automatetheplanet.com/microsoft-edge-webdriver-what-everybody-ought-know-about/)  
+所以在NuGet要加入 Selenium.WebDriver或是要多安裝Firefox跟Chrome版的      
+後面我用fireFox  
+因為edge目前失敗  
