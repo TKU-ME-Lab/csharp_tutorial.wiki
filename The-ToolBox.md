@@ -17,3 +17,10 @@ ImageBox是用來顯示圖片用的
   * AutoSize:框框變成影像大小。  
   * CenterImage:  
   * Zoom:影像會維持比例縮放去fit框框。  
+
+## 尋找control  
+
+    string findText = "label_" + row.ToString() + col.ToString() + "U";
+    Label labelFind = (Label)this.Controls.Find(findText, false).FirstOrDefault();
+
+
