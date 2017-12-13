@@ -4,6 +4,11 @@
 ## ComboBox  
 ## Label  
 ## ListBox  
+### basic 
+增加到最後一行  
+`listbox1.Items.Add("string")`  
+插入  
+`listbox1.Items.Insert([int 位置], "string")`  
 ## ListView  
 ## TextBox  
 ## ImageBox  
