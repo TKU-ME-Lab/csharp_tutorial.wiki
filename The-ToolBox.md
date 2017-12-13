@@ -18,6 +18,7 @@ ImageBox是用來顯示圖片用的
   * CenterImage:  
   * Zoom:影像會維持比例縮放去fit框框。  
 
+# Contrul用法  
 ## 尋找control  
 
     string findText = "label_" + row.ToString() + col.ToString() + "U";
