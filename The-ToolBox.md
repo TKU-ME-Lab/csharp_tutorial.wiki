@@ -10,6 +10,7 @@
 插入  
 `listbox1.Items.Insert([int 位置], "string")`  
 ## ListView  
+[link](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/ListView)  
 ## TextBox  
 ## ImageBox  
 ### Introduction  
