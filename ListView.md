@@ -1,5 +1,5 @@
 # 建立`ColumnHeader`  
-'ColumnHeader header1 = new ColumnHeader();`  
+`ColumnHeader header1 = new ColumnHeader();`  
 # `Header`參數  
 `header1.Text = "col1";`  
 `header1.TextAlign = HorizontalAlignment.Center;`  
