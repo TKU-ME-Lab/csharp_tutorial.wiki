@@ -7,6 +7,6 @@
 # 加入  
 `listView1.Columns.Add(header1);`  
 # 輸入值  
-`ListViewItem item1 = new ListViewItem("row1");`  
-`item1.SubItems.Add("row2");`  
+`ListViewItem item1 = new ListViewItem("col1");`  
+`item1.SubItems.Add("col2");`  
 `listView1.Items.Add(item1);`  
