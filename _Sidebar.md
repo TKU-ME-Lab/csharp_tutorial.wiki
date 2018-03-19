@@ -2,6 +2,7 @@
 效仿阿洲那類的  
 
 * [ToolBox](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/The-ToolBox)  
+  * [Chart](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/Chart-toolbox)  
   
 * [Emgu CV](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/EmguCV-3.x)  
   * [basic](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/Basic)
