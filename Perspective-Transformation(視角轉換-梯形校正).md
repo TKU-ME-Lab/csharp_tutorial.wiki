@@ -6,3 +6,8 @@
     var matrix = CvInvoke.GetPerspectiveTransform(src, dst);
     CvInvoke.WarpPerspective(mat, mat, matrix,new Size(1280,720));
 
+要只有點的話  
+
+    PointF[] input = new[]{new PointF(0, 0)};
+    PointF[] output  = CvInvoke.PerspectiveTransform(input, matrix);
+
