@@ -45,3 +45,27 @@
             else
                 return -1;
         }
+
+## get value(有效率的版本 需要unsafe)
+
+    public byte  GetValue(Mat mat, int row, int col)
+        {
+            unsafe
+            {
+                if (mat.NumberOfChannels == 1)
+                {
+                    if (mat.ElementSize == 1)
+                    {
+                        byte* pixelPtr = (byte*)mat.DataPointer;
+                        return pixelPtr[row * mat.Cols + col];
+                    }
+                    else
+                    {
+                        Trace.Assert(false,"mat element size is not CV_8U");
+                        return 0;
+                    }
+                }
+                else
+                    return 0;
+            }
+        }
