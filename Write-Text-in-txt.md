@@ -1,3 +1,4 @@
+`using System.IO;`
 # 讀取部分  
 ## 利用SteamReader  
 
