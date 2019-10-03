@@ -16,4 +16,8 @@
 但是如果今天我希望做完task才到下一行，就要加上await，記得function 也要加上 async (在回傳型態前)  
 `await Task.Run(()=> delay());`  
 # WPF
-this.Dispatcher.Invoke((Action)(() =>{textBox1.Text = "text";}));
+`this.Dispatcher.Invoke((Action)(() =>{textBox1.Text = "text";}));`
+
+`if (!Dispatcher.CheckAccess())`  
+`   Dispatcher.Invoke(DispatcherPriority.Normal, (Action)(()=> {textBox1.Text = "text";}));`
+
