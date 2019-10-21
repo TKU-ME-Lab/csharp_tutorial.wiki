@@ -18,5 +18,7 @@
   * [threads](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/Threading)  
 * [mySQL](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/mySQL)  
 * [error](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/some-error)
-  
+* 其他
+  * [txt R/W]
+
 * [C# tips](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/C%23-tips)  
