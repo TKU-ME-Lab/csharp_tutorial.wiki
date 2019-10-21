@@ -19,6 +19,6 @@
 * [mySQL](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/mySQL)  
 * [error](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/some-error)
 * 其他
-  * [txt R/W]
+  * [txt R/W](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/Write-Text-in-txt)
 
 * [C# tips](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/C%23-tips)  
