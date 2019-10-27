@@ -12,6 +12,7 @@
   * [重心、平均](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/%E6%89%BE%E9%87%8D%E5%BF%83%E3%80%81%E5%B9%B3%E5%9D%87%E7%9A%84%E4%B8%80%E4%BA%9B%E6%96%B9%E6%B3%95)  
   * [視角轉換](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/Perspective-Transformation(%E8%A6%96%E8%A7%92%E8%BD%89%E6%8F%9B-%E6%A2%AF%E5%BD%A2%E6%A0%A1%E6%AD%A3))
   * [get pixel color](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/get-color)  
+  * [InRange](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/InRange)
   * links  
 * C#結構類  
   * Events [(1)](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/Event-簡易) [(2)](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/Events)  
