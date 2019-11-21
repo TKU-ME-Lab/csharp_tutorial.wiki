@@ -23,6 +23,5 @@
 
 ### doEvents
 
-        Action action = delegate { };
-        Dispatcher.CurrentDispatcher.Invoke(DispatcherPriority.Input, action);
-
+    Action action = delegate { };
+    Dispatcher.CurrentDispatcher.Invoke(DispatcherPriority.Input, action);
