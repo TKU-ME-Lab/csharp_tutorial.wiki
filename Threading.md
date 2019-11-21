@@ -21,3 +21,8 @@
 `if (!Dispatcher.CheckAccess())`  
 `   Dispatcher.Invoke(DispatcherPriority.Normal, (Action)(()=> {textBox1.Text = "text";}));`
 
+### doEvents
+
+        Action action = delegate { };
+        Dispatcher.CurrentDispatcher.Invoke(DispatcherPriority.Input, action);
+
