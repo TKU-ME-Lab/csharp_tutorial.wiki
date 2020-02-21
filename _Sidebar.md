@@ -1,6 +1,3 @@
-是應該準備個openCV的工具箱  
-效仿阿洲那類的  
-
 * [ToolBox](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/The-ToolBox)  
   * [Chart](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/Chart-toolbox)  
   * [MessageBox](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/Message-box)  
@@ -22,5 +19,5 @@
 * [error](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/some-error)
 * 其他
   * [txt R/W](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/Write-Text-in-txt)
-
+  * [text UI 長寬](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/Text-Width-Height-(WPF)
 * [C# tips](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/C%23-tips)  
