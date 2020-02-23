@@ -19,5 +19,5 @@
 * [error](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/some-error)
 * 其他
   * [txt R/W](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/Write-Text-in-txt)
-  * [text UI 長寬](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/Text-Width-Height-(WPF))
+  * [text UI 長寬](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/Text-Width-Height-(WPF)
 * [C# tips](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/C%23-tips)  
