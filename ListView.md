@@ -23,3 +23,84 @@
               //以此類推
             }
         }
+# WPF  
+在listView裡  
+style  
+
+    <ListView.ItemContainerStyle>
+      <Style TargetType="ListViewItem">
+        <Setter Property="HorizontalContentAlignment" Value="Stretch" />
+      </Style>
+    </ListView.ItemContainerStyle>
+
+head(上面的是有checkbox的) 
+ 
+    <ListView.View>
+      <GridView>
+    
+      <GridViewColumn  Header="c" Width="30" >
+        <GridViewColumn.CellTemplate>
+          <DataTemplate>
+            <Grid Background="Transparent">
+              <CheckBox IsChecked="{Binding isChecked}"/>
+            </Grid>
+          </DataTemplate>
+        </GridViewColumn.CellTemplate>
+      </GridViewColumn>
+
+      <GridViewColumn  Header="Gen" Width="80" >
+        <GridViewColumn.CellTemplate>
+          <DataTemplate>
+            <Grid Background="Transparent">
+              <TextBlock Text="{Binding Col1}" Foreground="{Binding Color1}"/>
+            </Grid>
+          </DataTemplate>
+        </GridViewColumn.CellTemplate>
+      </GridViewColumn>
+
+      </GridView>
+    </ListView.View>
+
+## 程式  
+
+    public class ListViewData : INotifyPropertyChanged
+    {
+        bool _check;
+        string col1;
+
+        public ListViewData(string col1, SolidColorBrush C1)
+        {
+            _check = false;
+            Col1 = col1;
+            Color1 = C1;
+
+        }
+      public bool isChecked
+        {
+            set
+            {
+                _check = value;
+                NotifyPropertyChanged("isChecked");
+            }
+            get { return _check; }
+        }
+        public string Col1
+        {
+            set
+            {
+                col1 = value;
+                NotifyPropertyChanged("Col1");
+            }
+            get { return col1; }
+        }
+
+        public SolidColorBrush Color1 { get; set; } = new SolidColorBrush(Colors.Black);
+
+        public event PropertyChangedEventHandler PropertyChanged;
+        protected void NotifyPropertyChanged(string propertyName)
+        {
+            if (PropertyChanged != null)
+            { PropertyChanged(this, new PropertyChangedEventArgs(propertyName)); }
+        }
+    }
+
