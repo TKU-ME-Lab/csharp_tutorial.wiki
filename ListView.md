@@ -104,3 +104,11 @@ head(上面的是有checkbox的)
         }
     }
 
+變數設定  
+
+    ObservableCollection<ListViewData> ListViewDataCollection = new ObservableCollection<ListViewData>();
+
+連結  
+
+    LV_myListView.ItemsSource = ListViewDataCollection;
+
