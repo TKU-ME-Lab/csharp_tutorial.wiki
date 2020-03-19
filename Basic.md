@@ -10,6 +10,8 @@ Mat_<int>對應CV_32S
 Mat_<float>對應CV_32F  
 Mat_<double>對應CV_64F  
 ### WPF顯示在imagebox  
+need using Emge.CV  
+and參考system.drawing  
 
     public static class BitmapSourceConvert
     {
