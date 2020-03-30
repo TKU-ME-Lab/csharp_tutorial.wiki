@@ -1,7 +1,7 @@
 # Wpf  
 wpf中的imagebox是使用BitmapSource，所以常常要轉換。
 
-public static Mat ConvertBitmapToMat(System.Drawing.Bitmap bmp)
+    public static Mat ConvertBitmapToMat(System.Drawing.Bitmap bmp)
         {
             // Lock the bitmap's bits.  
             System.Drawing.Rectangle rect = new System.Drawing.Rectangle(0, 0, bmp.Width, bmp.Height);
