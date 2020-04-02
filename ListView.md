@@ -112,3 +112,8 @@ head(上面的是有checkbox的)
 
     LV_myListView.ItemsSource = ListViewDataCollection;
 
+### 取得選擇的index  
+
+    int selectIndex = LV_myListView.SelectedIndex;
+    string selectString = ListViewDataCollection[selectIndex].Col1.ToString();
+
