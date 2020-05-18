@@ -40,7 +40,7 @@ and參考system.drawing
 Emgu 4開始可能不能使用  
 用下面方法試試  
 
-   public static BitmapSource MatToBitmap(IInputArray mat)
+    public static BitmapSource MatToBitmap(IInputArray mat)
         {
             WriteableBitmap bitmap = null;
             if (((Mat)mat).NumberOfChannels == 4)
