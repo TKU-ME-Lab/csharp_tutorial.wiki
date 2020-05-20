@@ -24,3 +24,33 @@ wpf中的imagebox是使用BitmapSource，所以常常要轉換。
             return mat;
         }
 
+
+但在Emgu 4開始 IImage已被刪除(的樣子)  
+而且，轉bitmatSource效率不好，下面的好像比較快。  
+
+    public static BitmapSource MatToBitmap(IInputArray mat)
+        {
+            WriteableBitmap bitmap = null;
+            if (((Mat)mat).NumberOfChannels == 4)
+                bitmap = new WriteableBitmap(((Mat)mat).Width, ((Mat)mat).Height, 96.0, 96.0, System.Windows.Media.PixelFormats.Bgra32, null);
+            else if (((Mat)mat).NumberOfChannels == 3)
+                bitmap = new WriteableBitmap(((Mat)mat).Width, ((Mat)mat).Height, 96.0, 96.0, System.Windows.Media.PixelFormats.Bgr24, null);
+            else if (((Mat)mat).NumberOfChannels == 1)
+                bitmap = new WriteableBitmap(((Mat)mat).Width, ((Mat)mat).Height, 96.0, 96.0, System.Windows.Media.PixelFormats.Gray8, null);
+            bitmap.Lock();
+            unsafe
+            {
+                var region = new Int32Rect(0, 0, ((Mat)mat).Width, ((Mat)mat).Height);
+                int ch = ((Mat)mat).NumberOfChannels;
+                int stride = (((Mat)mat).Width * ch);
+                int bitPerPixCh = 8;
+                bitmap.WritePixels(region, ((Mat)mat).DataPointer, (stride * ((Mat)mat).Height), stride);
+                bitmap.AddDirtyRect(region);
+            }
+            bitmap.Unlock();
+
+            return bitmap;
+        }
+
+
+
