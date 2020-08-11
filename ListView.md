@@ -61,6 +61,17 @@ head(上面的是有checkbox的)
       </GridView>
     </ListView.View>
 
+想要改Title的顏色  
+
+    <GridView.ColumnHeaderContainerStyle>
+        <Style TargetType="{x:Type GridViewColumnHeader}">
+            <!-- Set any properties you want to set -->
+            <Setter Property="Background" Value="LightBlue" />
+            <Setter Property="Foreground" Value="Black" />
+            <Setter Property="FontWeight" Value="Bold" />
+        </Style>
+    </GridView.ColumnHeaderContainerStyle>
+
 ## 程式  
 
     public class ListViewData : INotifyPropertyChanged
