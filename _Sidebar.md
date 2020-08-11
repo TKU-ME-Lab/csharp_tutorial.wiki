@@ -2,7 +2,7 @@
   * [Chart](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/Chart-toolbox)  
   * [MessageBox](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/Message-box)  
   * [ListView](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/ListView)  
-  * [Textbox](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/Textbox%E8%A8%AD%E8%A8%88)  
+  * [Textbox設計](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/Textbox%E8%A8%AD%E8%A8%88)  
   
 * [Emgu CV](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/EmguCV-3.x)  
   * [basic](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/Basic)
