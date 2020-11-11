@@ -16,7 +16,7 @@
 
 # 寫入部分
 
-    StreamWriter sw = new StreamWriter("data.txt",true);
+    StreamWriter sw = new StreamWriter("data.txt",false);
     sw.WriteLine("hello world");
     sw.Flush();
     sw.Close();
