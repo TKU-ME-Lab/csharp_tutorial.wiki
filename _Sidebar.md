@@ -13,6 +13,8 @@
   * [InRange](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/InRange)
   * [FloodFill](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/FloodFill)
   * [Dilate, Erode](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/Dilate,-Erode)  
+* [my Emgu Tool]  
+  *[]
 * C#結構類  
   * Events [(1)](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/Event-簡易) [(2)](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/Events)  
   * [threads](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/Threading)  
