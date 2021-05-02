@@ -24,7 +24,7 @@
   * [BitmapSource & Mat](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/BitmapSource-&-Mat)  
   * [IntPtr & Mat](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/IntPtr-&-Mat)  
 * 其他
-  * [txt R/W](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/Write-Text-in-txt)
+  * [Text reader/writer](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/Write-Text-in-txt)
   * [file/folder](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/%E8%B3%87%E6%96%99%E7%A2%BA%E8%AA%8D%E3%80%81%E7%A7%BB%E5%8B%95%E3%80%81%E5%88%AA%E9%99%A4)  
   * [text UI 長寬](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/Text-Width-Height-_WPF)
 * [C# tips](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/C%23-tips)  
