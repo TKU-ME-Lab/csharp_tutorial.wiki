@@ -95,7 +95,7 @@ head(上面的是有checkbox的)
             }
             get { return _check; }
         }
-        public string Col1 
+        public string Col1 //Binding
         {
             set
             {
