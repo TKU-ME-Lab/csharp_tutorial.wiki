@@ -95,12 +95,12 @@ head(上面的是有checkbox的)
             }
             get { return _check; }
         }
-        public string Col1 //Binding
+        public string Col1 
         {
             set
             {
                 col1 = value;
-                NotifyPropertyChanged("Col1");
+                NotifyPropertyChanged("Col1");//Binding
             }
             get { return col1; }
         }
