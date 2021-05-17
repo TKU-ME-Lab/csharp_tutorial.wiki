@@ -13,7 +13,7 @@
   * [InRange](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/InRange)
   * [FloodFill](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/FloodFill)
   * [Dilate, Erode](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/Dilate,-Erode)  
-* [my Emgu Tool]  
+* my Emgu Tool  
   * [add layer](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/adding-layer)
 * C#結構類  
   * Events [(1)](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/Event-簡易) [(2)](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/Events)  
@@ -26,5 +26,6 @@
 * 其他
   * [Text reader/writer](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/Write-Text-in-txt)
   * [file/folder](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/%E8%B3%87%E6%96%99%E7%A2%BA%E8%AA%8D%E3%80%81%E7%A7%BB%E5%8B%95%E3%80%81%E5%88%AA%E9%99%A4)  
-  * [text UI 長寬](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/Text-Width-Height-_WPF)
+  * [text UI 長寬](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/Text-Width-Height-_WPF)  
+  * [Drop](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/Drop)  
 * [C# tips](https://github.com/TKU-ME-Lab/csharp_tutorial/wiki/C%23-tips)  
