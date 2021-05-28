@@ -100,7 +100,8 @@ head(上面的是有checkbox的)
             set
             {
                 col1 = value;
-                NotifyPropertyChanged("Col1");//Binding
+                //有了這個才會更新，所以如果是同時更新，那只需要一個參數是這麼寫就可以了
+                NotifyPropertyChanged("Col1");//Binding 
             }
             get { return col1; }
         }
