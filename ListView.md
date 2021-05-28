@@ -72,6 +72,14 @@ head(上面的是有checkbox的)
         </Style>
     </GridView.ColumnHeaderContainerStyle>
 
+想要置中data(如果Value是Stretch那就可以個別修改)  
+
+    <ListView.ItemContainerStyle>
+        <Style TargetType="ListViewItem">
+            <Setter Property="HorizontalContentAlignment" Value="Center"/>
+        </Style>
+    </ListView.ItemContainerStyle>
+
 ## 程式  
 
     public class ListViewData : INotifyPropertyChanged
